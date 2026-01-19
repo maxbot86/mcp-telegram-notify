@@ -1,0 +1,30 @@
+[project]
+name = "mcp-sqlite-demo"
+version = "0.1.0"
+description = "MCP local and remote  with tools to send notifications via Telegram"
+authors = [
+    {name = "Maximiliano",email = "mansilla.maximiliano@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13,<4.0"
+dependencies = [
+    "fastmcp (>=2.2.6,<3.0.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)",
+    "pytest (>=9.0.2,<10.0.0)",
+    "prometheus-client (>=0.24.1,<0.25.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
